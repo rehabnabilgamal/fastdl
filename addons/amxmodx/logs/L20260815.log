@@ -1,0 +1,134 @@
+L 08/15/2026 - 08:58:10: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 08:58:10: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 08:58:10: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/15/2026 - 08:58:10: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/15/2026 - 08:58:48: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/15/2026 - 09:16:27: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/15/2026 - 09:16:42: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 08/15/2026 - 09:18:36: -------- Mapchange to de_airstrip --------
+L 08/15/2026 - 09:18:36: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/15/2026 - 09:18:36: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/15/2026 - 09:18:38: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/15/2026 - 09:46:02: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 09:46:02: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 09:46:02: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/15/2026 - 09:46:18: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/15/2026 - 10:04:19: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/15/2026 - 10:04:34: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 08/15/2026 - 10:06:36: -------- Mapchange to de_airstrip --------
+L 08/15/2026 - 10:06:36: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/15/2026 - 10:06:39: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/15/2026 - 10:54:43: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 10:54:43: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 10:54:43: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/15/2026 - 10:54:48: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/15/2026 - 10:55:37: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 10:55:37: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 10:55:37: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/15/2026 - 10:55:40: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/15/2026 - 11:01:53: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 11:01:54: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 11:01:54: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/15/2026 - 11:03:10: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 11:03:10: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 11:03:10: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/15/2026 - 11:03:26: [admin.amxx] Login: "-{VIPER}-<9><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/15/2026 - 11:08:09: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 11:08:09: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 11:08:09: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/15/2026 - 11:10:33: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 11:10:33: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 11:10:33: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/15/2026 - 11:11:09: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/15/2026 - 11:11:17: [admin.amxx] Login: "FG-Mike_007<9><STEAM_2:0:1989026734><>" kicked due to invalid password (account "FG-Mike_007") (address "141.98.142.72")
+L 08/15/2026 - 11:11:28: [admin.amxx] Login: "FG-Mike_007<10><STEAM_2:0:1989026734><>" became an admin (account "FG-Mike_007") (access "bcdefijklmnopqrstuv") (address "141.98.142.72")
+L 08/15/2026 - 11:29:05: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/15/2026 - 11:29:21: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 08/15/2026 - 11:31:24: -------- Mapchange to de_airstrip --------
+L 08/15/2026 - 11:31:24: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/15/2026 - 11:32:07: [admincmd.amxx] Cmd: "DarkNight RPG<0><><>" ask for players list
+L 08/15/2026 - 11:51:02: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 11:51:02: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 11:51:08: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/15/2026 - 12:01:42: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 12:01:42: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 12:01:47: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/15/2026 - 12:30:20: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 12:30:20: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 12:36:34: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 12:36:35: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 12:36:43: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/15/2026 - 12:54:52: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/15/2026 - 12:55:07: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 08/15/2026 - 12:57:01: -------- Mapchange to de_airstrip --------
+L 08/15/2026 - 13:11:49: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 13:11:49: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 13:11:54: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/15/2026 - 13:17:14: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 13:17:14: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 13:18:38: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 13:18:38: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 13:18:42: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/15/2026 - 13:21:19: [admin.amxx] Login: "-{VIPER}-<10><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/15/2026 - 13:21:38: [admin.amxx] Login: "-{VIPER}-<11><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/15/2026 - 13:25:40: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:40: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:41: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:41: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:41: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:41: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:41: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:42: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:42: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:42: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:42: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:42: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:43: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:43: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:43: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:43: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:43: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:44: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:44: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:44: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:44: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:45: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:45: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:46: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:46: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:46: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:46: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:47: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:47: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:47: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:47: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:48: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:48: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:48: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 0 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:51: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 1 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:51: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 1 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:52: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 1 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:53: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 5 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:53: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 5 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:55: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 5 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:55: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 5 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:55: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 5 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:56: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 5 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:56: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 5 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:56: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 5 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:56: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 5 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:57: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 5 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:57: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 5 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:57: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 5 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:25:57: [plmenu.amxx] Cmd: "-{VIPER}-<11><STEAM_2:0:1056747157><>" slap with 5 damage "Woody_Harrelson<3><BOT><>"
+L 08/15/2026 - 13:29:18: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 13:29:18: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 13:47:36: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/15/2026 - 13:47:51: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 08/15/2026 - 21:00:59: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 21:00:59: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 21:02:53: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.121.225")
+L 08/15/2026 - 21:17:43: [admin.amxx] Login: "-{VIPER}-<11><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.121.225")
+L 08/15/2026 - 21:42:07: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/15/2026 - 21:42:07: -------- Mapchange to de_dust2 --------
+L 08/15/2026 - 21:42:16: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.121.225")

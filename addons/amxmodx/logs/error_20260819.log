@@ -1,0 +1,10 @@
+L 08/19/2026 - 22:03:26: Start of error session.
+L 08/19/2026 - 22:03:26: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260819.log")
+L 08/19/2026 - 22:03:26: [ENGINE] Invalid player 8
+L 08/19/2026 - 22:03:26: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "set_view") - debug not enabled!
+L 08/19/2026 - 22:03:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/19/2026 - 22:08:55: Start of error session.
+L 08/19/2026 - 22:08:55: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260819.log")
+L 08/19/2026 - 22:08:55: [ENGINE] Invalid player 8
+L 08/19/2026 - 22:08:55: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "set_view") - debug not enabled!
+L 08/19/2026 - 22:08:55: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).

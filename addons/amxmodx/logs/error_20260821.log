@@ -1,0 +1,5 @@
+L 08/21/2026 - 07:53:42: Start of error session.
+L 08/21/2026 - 07:53:42: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260821.log")
+L 08/21/2026 - 07:53:42: Player 1 is not in game.
+L 08/21/2026 - 07:53:42: [AMXX] Run time error 10 (plugin "player_menu.amxx") (native "menu_display") - debug not enabled!
+L 08/21/2026 - 07:53:42: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).

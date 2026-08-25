@@ -1,0 +1,5 @@
+L 08/22/2026 - 12:51:29: Start of error session.
+L 08/22/2026 - 12:51:29: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260822.log")
+L 08/22/2026 - 12:51:29: Function "cmdOwnerHP" was not found
+L 08/22/2026 - 12:51:29: [AMXX] Run time error 19 (plugin "owner_menu.amxx") - debug not enabled!
+L 08/22/2026 - 12:51:29: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).

@@ -1,0 +1,897 @@
+L 08/16/2026 - 20:11:21: Start of error session.
+L 08/16/2026 - 20:11:21: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260816.log")
+L 08/16/2026 - 20:11:21: Function "cmd_cam" was not found
+L 08/16/2026 - 20:11:21: [AMXX] Run time error 19 (plugin "huds_menu.amxx") - debug not enabled!
+L 08/16/2026 - 20:11:21: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:11:32: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:11:32: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:11:32: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:11:33: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:11:33: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:11:33: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:11:33: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:11:33: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:11:33: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:11:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:11:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:11:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:11:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:11:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:11:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:11:35: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:11:35: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:11:35: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:11:35: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:11:35: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:11:35: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:13:10: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:13:10: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:13:10: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:13:10: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:13:10: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:13:10: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:07: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:23:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:07: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:23:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:07: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:23:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:07: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:23:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:07: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:23:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:07: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:23:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:07: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:23:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:07: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_close") - debug not enabled!
+L 08/16/2026 - 20:23:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:12: Start of error session.
+L 08/16/2026 - 20:23:12: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260816.log")
+L 08/16/2026 - 20:23:12: Function "cmd_get" was not found
+L 08/16/2026 - 20:23:12: [AMXX] Run time error 19 (plugin "huds_menu.amxx") - debug not enabled!
+L 08/16/2026 - 20:23:12: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:20: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:20: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:23:20: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:23: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:23: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:23:23: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:24: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:24: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:23:24: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:24: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:24: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:23:24: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:25: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:25: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:23:25: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:25: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:25: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:23:25: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:26: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:23:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:26: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:23:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:23:26: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:23:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:23:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:36:47: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:36:47: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:36:47: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:36:47: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:36:47: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 20:36:47: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:40:48: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:40:48: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:40:48: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:40:48: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:40:48: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:40:48: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:40:48: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:40:48: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:40:48: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:40:48: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:40:48: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:40:48: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:40:48: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:40:48: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:40:48: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:40:48: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:40:48: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:40:48: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:40:48: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:40:48: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 20:40:48: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 20:40:48: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 20:40:48: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_close") - debug not enabled!
+L 08/16/2026 - 20:40:48: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:40:04: Start of error session.
+L 08/16/2026 - 21:40:04: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260816.log")
+L 08/16/2026 - 21:40:04: Function "cmd_get" was not found
+L 08/16/2026 - 21:40:04: [AMXX] Run time error 19 (plugin "huds_menu.amxx") - debug not enabled!
+L 08/16/2026 - 21:40:04: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:40:14: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:40:14: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 21:40:14: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:40:16: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:40:16: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 21:40:16: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:40:16: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:40:16: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 21:40:16: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:40:17: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:40:17: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 21:40:17: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:40:17: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:40:17: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 21:40:17: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:40:18: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:40:18: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 21:40:18: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:40:18: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:40:18: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 21:40:18: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:40:19: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:40:19: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 21:40:19: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:40:19: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:40:19: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 21:40:19: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:41:44: Called dynanative into a paused plugin.
+L 08/16/2026 - 21:41:44: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "dn_show_player_menu") - debug not enabled!
+L 08/16/2026 - 21:41:44: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:51:12: Start of error session.
+L 08/16/2026 - 21:51:12: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260816.log")
+L 08/16/2026 - 21:51:12: Function "cmd_get" was not found
+L 08/16/2026 - 21:51:12: [AMXX] Run time error 19 (plugin "huds_menu.amxx") - debug not enabled!
+L 08/16/2026 - 21:51:12: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:51:22: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:51:22: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 21:51:22: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:51:23: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:51:23: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 21:51:23: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:51:24: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:51:24: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 21:51:24: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:51:24: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:51:24: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 21:51:24: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:51:25: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:51:25: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 21:51:25: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:51:25: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:51:25: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 21:51:25: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:51:26: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:51:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 21:51:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:51:26: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:51:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 21:51:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:51:26: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:51:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 21:51:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:54:26: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:54:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 21:54:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:54:26: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:54:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 21:54:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:54:26: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:54:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 21:54:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:54:26: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:54:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 21:54:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:54:26: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:54:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 21:54:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:54:26: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:54:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 21:54:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:54:26: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:54:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 21:54:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 21:54:26: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 21:54:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_close") - debug not enabled!
+L 08/16/2026 - 21:54:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:07:37: Start of error session.
+L 08/16/2026 - 22:07:37: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260816.log")
+L 08/16/2026 - 22:07:37: Function "cmd_get" was not found
+L 08/16/2026 - 22:07:37: [AMXX] Run time error 19 (plugin "huds_menu.amxx") - debug not enabled!
+L 08/16/2026 - 22:07:37: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:07:48: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:07:48: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:07:48: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:07:49: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:07:49: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:07:49: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:07:49: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:07:49: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:07:49: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:07:50: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:07:50: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:07:50: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:07:50: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:07:50: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:07:50: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:07:51: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:07:51: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:07:51: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:07:51: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:07:51: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:07:51: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:07:56: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:07:56: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:07:56: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:07:56: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:07:56: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:07:56: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:10:59: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:10:59: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:10:59: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:10:59: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:10:59: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:10:59: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:10:59: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:10:59: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:10:59: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:10:59: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:10:59: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:10:59: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:10:59: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:10:59: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:10:59: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:10:59: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:10:59: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:10:59: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:10:59: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:10:59: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:10:59: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:10:59: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:10:59: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_close") - debug not enabled!
+L 08/16/2026 - 22:10:59: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:11:03: Start of error session.
+L 08/16/2026 - 22:11:03: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260816.log")
+L 08/16/2026 - 22:11:03: Function "cmd_get" was not found
+L 08/16/2026 - 22:11:03: [AMXX] Run time error 19 (plugin "huds_menu.amxx") - debug not enabled!
+L 08/16/2026 - 22:11:03: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:11:15: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:11:15: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:11:15: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:11:15: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:11:15: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:11:15: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:11:16: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:11:16: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:11:16: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:11:16: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:11:16: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:11:16: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:11:17: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:11:17: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:11:17: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:11:17: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:11:17: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:11:17: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:11:18: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:11:18: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:11:18: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:11:57: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:11:57: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:11:57: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:11:57: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:11:57: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:11:57: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:21:37: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:21:37: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:21:37: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:21:37: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:21:37: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:21:37: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:21:37: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:21:37: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:21:37: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:21:37: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:21:37: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:21:37: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:21:37: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:21:37: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:21:37: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:21:37: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:21:37: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:21:37: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:21:37: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:21:37: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:21:37: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:21:37: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:21:37: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_close") - debug not enabled!
+L 08/16/2026 - 22:21:37: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:21:41: Start of error session.
+L 08/16/2026 - 22:21:41: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260816.log")
+L 08/16/2026 - 22:21:41: Function "cmd_get" was not found
+L 08/16/2026 - 22:21:41: [AMXX] Run time error 19 (plugin "huds_menu.amxx") - debug not enabled!
+L 08/16/2026 - 22:21:41: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:21:48: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:21:48: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_close") - debug not enabled!
+L 08/16/2026 - 22:21:48: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:21:57: Start of error session.
+L 08/16/2026 - 22:21:57: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260816.log")
+L 08/16/2026 - 22:21:57: Function "cmd_get" was not found
+L 08/16/2026 - 22:21:57: [AMXX] Run time error 19 (plugin "huds_menu.amxx") - debug not enabled!
+L 08/16/2026 - 22:21:57: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:22:09: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:22:09: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:22:09: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:22:09: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:22:09: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:22:09: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:22:10: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:22:10: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:22:10: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:22:10: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:22:10: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:22:10: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:22:11: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:22:11: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:22:11: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:22:11: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:22:11: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:22:11: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:22:12: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:22:12: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:22:12: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:22:14: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:22:14: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:22:14: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:22:14: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:22:14: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:22:14: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:22:32: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:22:32: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:22:32: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:22:32: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:22:32: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:22:32: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:11: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:11: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:32:11: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:11: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:11: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:32:11: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:11: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:11: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:32:11: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:11: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:11: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:32:11: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:11: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:11: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:32:11: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:11: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:11: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:32:11: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:11: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:11: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:32:11: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:11: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:11: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_close") - debug not enabled!
+L 08/16/2026 - 22:32:11: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:15: Start of error session.
+L 08/16/2026 - 22:32:15: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260816.log")
+L 08/16/2026 - 22:32:15: Function "cmd_cam" was not found
+L 08/16/2026 - 22:32:15: [AMXX] Run time error 19 (plugin "huds_menu.amxx") - debug not enabled!
+L 08/16/2026 - 22:32:15: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:27: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:27: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:32:27: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:27: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:27: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:32:27: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:28: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:28: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:32:28: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:28: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:28: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:32:28: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:29: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:29: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:32:29: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:29: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:29: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:32:29: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:30: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:30: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:32:30: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:32:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:32:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:32:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:32:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:32:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:32:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:32:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_close") - debug not enabled!
+L 08/16/2026 - 22:32:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:38: Start of error session.
+L 08/16/2026 - 22:32:38: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260816.log")
+L 08/16/2026 - 22:32:38: Function "cmd_cam" was not found
+L 08/16/2026 - 22:32:38: [AMXX] Run time error 19 (plugin "huds_menu.amxx") - debug not enabled!
+L 08/16/2026 - 22:32:38: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:49: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:49: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:32:49: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:50: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:50: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:32:50: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:50: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:50: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:32:50: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:51: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:51: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:32:51: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:51: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:51: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:32:51: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:52: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:52: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:32:52: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:32:52: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:32:52: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:32:52: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:47:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:47:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:47:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:47:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:47:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:47:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:47:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:47:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:47:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:47:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:47:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:47:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:47:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:47:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:47:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:47:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:47:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:47:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:47:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:47:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:47:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:47:34: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:47:34: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_close") - debug not enabled!
+L 08/16/2026 - 22:47:34: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:47:38: Start of error session.
+L 08/16/2026 - 22:47:38: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260816.log")
+L 08/16/2026 - 22:47:38: Function "cmd_cam" was not found
+L 08/16/2026 - 22:47:38: [AMXX] Run time error 19 (plugin "huds_menu.amxx") - debug not enabled!
+L 08/16/2026 - 22:47:38: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:47:49: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:47:49: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:47:49: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:47:50: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:47:50: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:47:50: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:47:50: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:47:50: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:47:50: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:47:51: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:47:51: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:47:51: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:47:51: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:47:51: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:47:51: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:47:52: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:47:52: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:47:52: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:47:52: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:47:52: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:47:52: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:51:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:51:07: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:51:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:51:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:51:07: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:51:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:51:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:51:07: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:51:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:51:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:51:07: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:51:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:51:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:51:07: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:51:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:51:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:51:07: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:51:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:51:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:51:07: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:51:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:51:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:51:07: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_close") - debug not enabled!
+L 08/16/2026 - 22:51:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:51:14: Start of error session.
+L 08/16/2026 - 22:51:14: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260816.log")
+L 08/16/2026 - 22:51:14: Function "cmd_get" was not found
+L 08/16/2026 - 22:51:14: [AMXX] Run time error 19 (plugin "huds_menu.amxx") - debug not enabled!
+L 08/16/2026 - 22:51:14: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:51:25: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:51:25: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:51:25: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:51:26: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:51:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:51:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:51:26: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:51:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:51:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:51:27: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:51:27: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:51:27: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:51:27: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:51:27: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:51:27: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:51:28: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:51:28: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:51:28: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:51:28: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:51:28: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:51:28: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:54:14: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:54:14: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:54:14: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:54:14: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:54:14: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:54:14: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:54:14: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:54:14: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:54:14: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:54:14: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:54:14: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:54:14: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:54:14: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:54:14: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:54:14: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:54:14: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:54:14: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:54:14: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:54:14: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:54:14: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:54:14: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:54:14: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:54:14: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_close") - debug not enabled!
+L 08/16/2026 - 22:54:14: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:55:26: Start of error session.
+L 08/16/2026 - 22:55:26: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260816.log")
+L 08/16/2026 - 22:55:26: Function "cmd_stats" was not found
+L 08/16/2026 - 22:55:26: [AMXX] Run time error 19 (plugin "core_menu.amxx") - debug not enabled!
+L 08/16/2026 - 22:55:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:55:37: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:55:37: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:55:37: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:55:37: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:55:37: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:55:37: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:55:38: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:55:38: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:55:38: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:55:38: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:55:38: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:55:38: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:55:39: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:55:39: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:55:39: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:55:39: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:55:39: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:55:39: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:55:40: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:55:40: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:55:40: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:58:51: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:58:51: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:58:51: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:58:51: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:58:51: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:58:51: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:58:51: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:58:51: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:58:51: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:58:51: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:58:51: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:58:51: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:58:51: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:58:51: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:58:51: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:58:51: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:58:51: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:58:51: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:58:51: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:58:51: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 22:58:51: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:58:51: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:58:51: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_close") - debug not enabled!
+L 08/16/2026 - 22:58:51: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:58:55: Start of error session.
+L 08/16/2026 - 22:58:55: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260816.log")
+L 08/16/2026 - 22:58:55: Function "cmd_pbadd_chat" was not found
+L 08/16/2026 - 22:58:55: [AMXX] Run time error 19 (plugin "core_menu.amxx") - debug not enabled!
+L 08/16/2026 - 22:58:55: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:59:06: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:59:06: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:59:06: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:59:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:59:07: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:59:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:59:07: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:59:07: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:59:07: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:59:08: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:59:08: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:59:08: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:59:08: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:59:08: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:59:08: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:59:09: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:59:09: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:59:09: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 22:59:09: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 22:59:09: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/16/2026 - 22:59:09: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 23:02:06: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 23:02:06: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 23:02:06: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 23:02:06: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 23:02:06: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 23:02:06: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 23:02:06: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 23:02:06: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 23:02:06: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 23:02:06: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 23:02:06: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 23:02:06: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 23:02:06: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 23:02:06: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 23:02:06: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 23:02:06: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 23:02:06: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 23:02:06: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 23:02:06: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 23:02:06: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/16/2026 - 23:02:06: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/16/2026 - 23:02:06: [nVault] Invalid vault id: 0
+
+L 08/16/2026 - 23:02:06: [AMXX] Run time error 10 (plugin "core_menu.amxx") (native "nvault_close") - debug not enabled!
+L 08/16/2026 - 23:02:06: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).

@@ -1,0 +1,25 @@
+L 08/18/2026 - 05:06:29: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/18/2026 - 05:06:29: -------- Mapchange to de_dust2 --------
+L 08/18/2026 - 05:06:29: [AMXX] Plugin "owner_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_add_playtime") - check your modules.ini.
+L 08/18/2026 - 05:07:03: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.240.72")
+L 08/18/2026 - 05:24:46: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/18/2026 - 05:25:01: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 08/18/2026 - 05:26:55: -------- Mapchange to de_airstrip --------
+L 08/18/2026 - 05:26:55: [AMXX] Plugin "owner_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_add_playtime") - check your modules.ini.
+L 08/18/2026 - 06:11:39: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/18/2026 - 06:11:39: -------- Mapchange to de_dust2 --------
+L 08/18/2026 - 06:11:39: [AMXX] Plugin "owner_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_add_playtime") - check your modules.ini.
+L 08/18/2026 - 06:11:50: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/18/2026 - 06:11:50: -------- Mapchange to de_dust2 --------
+L 08/18/2026 - 06:11:50: [AMXX] Plugin "owner_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_add_playtime") - check your modules.ini.
+L 08/18/2026 - 06:13:50: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/18/2026 - 06:13:50: -------- Mapchange to de_dust2 --------
+L 08/18/2026 - 06:13:50: [AMXX] Plugin "owner_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_add_playtime") - check your modules.ini.
+L 08/18/2026 - 06:20:43: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.240.72")
+L 08/18/2026 - 06:24:54: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/18/2026 - 06:24:54: -------- Mapchange to de_dust2 --------
+L 08/18/2026 - 06:24:54: [AMXX] Plugin "owner_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_add_playtime") - check your modules.ini.
+L 08/18/2026 - 06:43:11: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/18/2026 - 06:43:26: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 08/18/2026 - 06:45:20: -------- Mapchange to de_airstrip --------
+L 08/18/2026 - 06:45:20: [AMXX] Plugin "owner_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_add_playtime") - check your modules.ini.

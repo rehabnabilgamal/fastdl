@@ -1,0 +1,261 @@
+L 08/14/2026 - 00:12:11: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 00:12:11: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 00:12:11: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider") - check your modules.ini.
+L 08/14/2026 - 00:12:44: [admin.amxx] Login: "-{VIPER}-gmndjkgmnfdklgnm<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 00:13:10: [admin.amxx] Login: "-{VIPER}-gmndjkgmnfdklgnm<2><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 00:13:17: [admin.amxx] Login: "-{VIPER}-<3><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 00:14:13: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 00:14:13: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 00:14:13: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider") - check your modules.ini.
+L 08/14/2026 - 00:14:28: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 00:16:59: [plmenu.amxx] Cmd: "-{VIPER}-<1><STEAM_2:0:1056747157><>" transfer "-{VIPER}-<1><STEAM_2:0:1056747157><>" (team "CT")
+L 08/14/2026 - 00:32:02: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 00:32:02: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 00:33:04: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 00:34:14: [plmenu.amxx] Cmd: "-{VIPER}-<1><STEAM_2:0:1056747157><>" transfer "-{VIPER}-<1><STEAM_2:0:1056747157><>" (team "CT")
+L 08/14/2026 - 00:57:29: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 00:57:29: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 00:57:55: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 00:57:55: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 00:58:00: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 00:58:59: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 00:59:00: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 00:59:05: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 01:04:13: [admin.amxx] Login: "-{VIPER}-<2><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 01:25:07: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 01:25:07: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 01:27:09: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 01:27:10: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 01:27:10: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 01:27:10: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 01:38:47: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 01:38:48: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 01:38:48: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 01:38:48: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 01:44:32: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 01:44:32: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 01:44:32: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 01:44:32: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 01:45:18: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 01:45:54: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 01:45:54: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 01:45:54: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 01:45:54: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 01:45:57: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 01:47:40: [plmenu.amxx] Cmd: "-{VIPER}-<1><STEAM_2:0:1056747157><>" transfer "-{VIPER}-<1><STEAM_2:0:1056747157><>" (team "TERRORIST")
+L 08/14/2026 - 01:48:18: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 01:48:18: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 01:48:18: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 01:48:18: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 01:48:31: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 01:49:19: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 01:49:19: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 01:49:19: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 01:49:19: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 01:49:22: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 01:56:04: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 01:56:04: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 01:56:04: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 01:56:04: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 01:58:51: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 02:03:43: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 02:03:43: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 02:03:43: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:03:43: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:03:49: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 02:08:35: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 02:08:35: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 02:08:35: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:08:35: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:08:39: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 02:09:42: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 02:09:42: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 02:09:42: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:09:42: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:09:46: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 02:09:49: [admin.amxx] Login: "-{VIPER}-<2><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 02:16:16: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 02:16:16: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 02:16:16: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:16:16: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:16:27: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 02:19:26: [admin.amxx] Login: "-{VIPER}-<3><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 02:21:06: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 02:21:06: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 02:21:06: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:21:06: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:21:32: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 02:22:12: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 02:22:13: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 02:22:13: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:22:13: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:26:13: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 02:26:13: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 02:26:13: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:26:13: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:26:16: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 02:29:02: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 02:29:02: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 02:29:02: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:29:02: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:29:06: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 02:36:34: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 02:36:34: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 02:36:34: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:36:34: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:39:01: [admin.amxx] Login: "DMLegion<1><STEAM_0:0:788035882><>" became an admin (account "DMLegion") (access "bcdefijklmnopqrstuv") (address "190.97.255.77")
+L 08/14/2026 - 02:40:52: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 02:40:52: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 02:40:52: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:40:52: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:41:07: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 02:41:07: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 02:41:07: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:41:07: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 02:41:11: [admin.amxx] Login: "DMLegion<1><STEAM_0:0:788035882><>" became an admin (account "DMLegion") (access "bcdefijklmnopqrstuv") (address "190.97.255.77")
+L 08/14/2026 - 02:41:12: [admin.amxx] Login: "-{VIPER}-<2><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 02:42:54: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" transfer "-{VIPER}-<2><STEAM_2:0:1056747157><>" (team "TERRORIST")
+L 08/14/2026 - 02:42:59: [admin.amxx] Login: "DMLegion<3><STEAM_0:0:788035882><>" became an admin (account "DMLegion") (access "bcdefijklmnopqrstuv") (address "190.97.255.77")
+L 08/14/2026 - 02:45:39: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:42: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:43: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:43: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:43: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:43: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:44: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:44: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:44: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:45: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:45: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:46: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:46: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:48: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:48: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:48: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:49: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:49: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:49: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:50: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:50: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:50: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:51: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:51: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:52: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:52: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:52: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:53: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:53: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:53: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:54: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:54: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:54: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:55: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:55: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:56: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:56: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:56: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:56: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:57: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:57: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:57: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:59: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:59: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:45:59: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:46:00: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:46:00: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:46:00: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:46:01: [plmenu.amxx] Cmd: "DMLegion<3><STEAM_0:0:788035882><>" slap with 0 damage "DMLegion<3><STEAM_0:0:788035882><>"
+L 08/14/2026 - 02:48:07: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:07: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:07: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:07: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:08: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:08: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:08: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:09: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:09: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:09: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:10: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:10: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:10: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:10: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:10: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:10: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:11: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:11: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 02:48:11: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" slap with 0 damage "-{VIPER}-<2><STEAM_2:0:1056747157><>"
+L 08/14/2026 - 03:01:09: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/14/2026 - 03:01:24: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_survivor
+L 08/14/2026 - 03:03:00: [plmenu.amxx] Cmd: "-{VIPER}-<2><STEAM_2:0:1056747157><>" transfer "-{VIPER}-<2><STEAM_2:0:1056747157><>" (team "SPECTATOR")
+L 08/14/2026 - 03:03:21: -------- Mapchange to de_survivor --------
+L 08/14/2026 - 03:03:21: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 03:03:21: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 03:03:23: [admin.amxx] Login: "-{VIPER}-<2><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.211.52")
+L 08/14/2026 - 03:03:23: [admin.amxx] Login: "DMLegion<3><STEAM_0:0:788035882><>" became an admin (account "DMLegion") (access "bcdefijklmnopqrstuv") (address "190.97.255.77")
+L 08/14/2026 - 17:58:25: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 17:58:25: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 17:58:25: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 17:58:25: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 18:02:25: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.135.85.154")
+L 08/14/2026 - 18:11:16: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 18:11:16: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 18:11:16: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 18:11:16: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 18:11:19: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.135.85.154")
+L 08/14/2026 - 18:26:00: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 18:26:01: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 18:26:01: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 18:26:01: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 18:27:44: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 18:27:44: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 18:27:44: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 18:27:44: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 18:34:00: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 18:34:01: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 18:34:01: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 18:34:01: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 18:34:50: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.135.85.154")
+L 08/14/2026 - 18:53:03: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/14/2026 - 18:53:18: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 08/14/2026 - 18:53:20: [admin.amxx] Login: "-{VIPER}-<11><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/14/2026 - 18:54:27: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 18:54:27: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 18:54:27: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 18:54:27: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 18:54:39: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/14/2026 - 19:12:44: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/14/2026 - 19:12:59: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 08/14/2026 - 19:14:53: -------- Mapchange to de_airstrip --------
+L 08/14/2026 - 19:14:53: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 19:14:53: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 19:17:03: [admin.amxx] Login: "-{VIPER}-<19><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/14/2026 - 19:20:35: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 19:20:35: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 19:20:35: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 19:20:35: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 19:20:42: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/14/2026 - 19:22:06: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 19:22:06: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 19:22:06: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 19:22:06: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 19:22:14: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/14/2026 - 19:23:11: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 19:23:11: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 19:23:11: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 19:23:11: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 19:23:20: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "197.133.104.249")
+L 08/14/2026 - 19:23:47: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/14/2026 - 19:23:48: -------- Mapchange to de_dust2 --------
+L 08/14/2026 - 19:23:48: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 19:23:48: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 19:39:54: [admin.amxx] Login: "DMLegion<8><STEAM_0:0:788035882><>" became an admin (account "DMLegion") (access "bcdefijklmnopqrstuv") (address "190.97.255.77")
+L 08/14/2026 - 19:58:35: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/14/2026 - 19:58:50: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 08/14/2026 - 20:00:46: -------- Mapchange to de_airstrip --------
+L 08/14/2026 - 20:00:46: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 20:00:46: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 20:19:02: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/14/2026 - 20:19:18: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_havana
+L 08/14/2026 - 20:21:11: -------- Mapchange to cs_havana --------
+L 08/14/2026 - 20:21:11: [AMXX] Plugin "extra_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.
+L 08/14/2026 - 20:21:11: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_hns_hider_locked") - check your modules.ini.

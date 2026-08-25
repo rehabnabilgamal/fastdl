@@ -1,0 +1,97 @@
+L 08/20/2026 - 14:08:47: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 14:08:48: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 14:08:48: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_set_quest_done") - check your modules.ini.
+L 08/20/2026 - 14:09:12: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.247.180")
+L 08/20/2026 - 14:13:34: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 14:13:34: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 14:13:34: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_set_quest_done") - check your modules.ini.
+L 08/20/2026 - 14:24:23: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.247.180")
+L 08/20/2026 - 19:05:59: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 19:05:59: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 19:05:59: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_set_quest_done") - check your modules.ini.
+L 08/20/2026 - 19:24:16: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/20/2026 - 19:24:31: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 08/20/2026 - 19:26:25: -------- Mapchange to de_airstrip --------
+L 08/20/2026 - 19:26:25: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_set_quest_done") - check your modules.ini.
+L 08/20/2026 - 19:59:17: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 19:59:17: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 19:59:31: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 19:59:31: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 20:00:20: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.247.180")
+L 08/20/2026 - 20:13:25: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 20:13:25: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 20:13:25: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_set_quest_done") - check your modules.ini.
+L 08/20/2026 - 20:32:34: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 20:32:34: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 20:32:34: [AMXX] Plugin "player_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_get_aces") - check your modules.ini.
+L 08/20/2026 - 20:37:52: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 20:37:52: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 20:40:43: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.247.180")
+L 08/20/2026 - 20:47:31: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 20:47:31: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 20:48:11: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.247.180")
+L 08/20/2026 - 20:49:28: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 20:49:29: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:07:46: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/20/2026 - 21:08:01: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 08/20/2026 - 21:09:55: -------- Mapchange to de_airstrip --------
+L 08/20/2026 - 21:25:41: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:25:41: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:25:45: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:25:45: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:29:29: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:29:29: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:29:33: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:29:33: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:30:29: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:30:29: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:31:18: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:31:18: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:31:28: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:31:28: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:31:40: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:31:40: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:32:39: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:32:39: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:32:43: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:32:43: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:34:46: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:34:46: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:35:02: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:35:02: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:35:41: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:35:41: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:36:29: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:36:29: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:36:57: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.247.180")
+L 08/20/2026 - 21:41:49: [admin.amxx] Login: "-{VIPER}-<9><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.247.180")
+L 08/20/2026 - 21:44:07: [admin.amxx] Login: "-{VIPER}-<10><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.247.180")
+L 08/20/2026 - 21:46:59: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:46:59: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:47:18: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.247.180")
+L 08/20/2026 - 21:55:14: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:55:14: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:56:18: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.247.180")
+L 08/20/2026 - 21:57:37: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:57:37: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:57:46: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.247.180")
+L 08/20/2026 - 21:59:26: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 21:59:26: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 21:59:30: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.247.180")
+L 08/20/2026 - 22:10:46: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 22:10:46: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 22:12:00: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.247.180")
+L 08/20/2026 - 22:12:18: [admin.amxx] Login: "-{VIPER}-<9><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.247.180")
+L 08/20/2026 - 22:13:19: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 22:13:19: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 22:13:24: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "41.69.247.180")
+L 08/20/2026 - 22:19:29: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 22:19:29: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 22:19:52: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 22:19:52: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 22:19:56: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 22:19:56: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 22:22:31: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 22:22:31: -------- Mapchange to de_dust2 --------
+L 08/20/2026 - 22:22:38: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/20/2026 - 22:22:38: -------- Mapchange to de_dust2 --------

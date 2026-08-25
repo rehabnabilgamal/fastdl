@@ -1,0 +1,11 @@
+** Molotov Cocktail For CS **
+
+=CREDITS=
+Model: EdisLeado, Biohazard, Sammath
+Animations: Sammath
+Skin: EdisLeado
+Sprites: EdisLeado, Sammath
+
+Big thanks to Biohazard for helping me with the missing faces on my lighter :) And Sammath for fixing the almost every problem I had and making amazing animations in 3dsmax :D
+
+Feel free to REMESH this dastardly model. I can't do it ;-) Reskin it, do whatever! 

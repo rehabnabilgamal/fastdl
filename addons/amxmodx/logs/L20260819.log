@@ -1,0 +1,97 @@
+L 08/19/2026 - 10:14:37: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 10:14:37: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 10:14:37: [AMXX] Plugin "owner_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_add_playtime") - check your modules.ini.
+L 08/19/2026 - 10:14:44: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 10:14:44: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 10:14:44: [AMXX] Plugin "owner_menu.amxx" failed to load: Plugin uses an unknown function (name "dn_add_playtime") - check your modules.ini.
+L 08/19/2026 - 10:22:05: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 10:22:05: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 10:40:22: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/19/2026 - 10:40:37: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 08/19/2026 - 10:42:31: -------- Mapchange to de_airstrip --------
+L 08/19/2026 - 19:03:32: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 19:03:32: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 19:04:22: [admin.amxx] Login: "-{VIPER}-<9><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "104.28.162.138")
+L 08/19/2026 - 19:22:34: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/19/2026 - 19:22:49: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 08/19/2026 - 19:24:54: -------- Mapchange to de_airstrip --------
+L 08/19/2026 - 19:24:56: [admin.amxx] Login: "-{VIPER}-<9><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "104.28.162.138")
+L 08/19/2026 - 19:43:10: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/19/2026 - 19:43:25: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be cs_havana
+L 08/19/2026 - 21:38:41: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:38:41: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:38:44: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:38:44: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:40:05: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:40:05: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:40:10: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:40:10: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:40:20: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:40:20: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:43:12: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:43:12: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:43:15: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:43:15: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:44:51: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:44:52: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:44:55: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:44:55: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:46:06: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:46:06: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:46:09: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:46:09: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:47:06: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:47:06: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:48:12: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:48:12: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:48:15: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:48:15: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:48:58: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:48:58: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:49:39: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:49:39: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:49:42: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:49:42: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:49:56: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:49:56: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:50:47: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:50:47: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:50:50: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:50:50: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:52:08: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:52:09: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:52:12: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:52:12: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:53:59: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:53:59: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:54:02: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:54:02: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:54:37: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:54:38: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:55:23: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:55:23: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:55:26: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:55:26: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:56:01: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:56:01: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:57:01: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:57:01: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:57:04: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:57:04: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:57:38: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:57:38: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:58:25: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 21:58:25: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 21:58:57: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "104.28.162.138")
+L 08/19/2026 - 22:04:50: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 22:04:50: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 22:06:15: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "104.28.162.138")
+L 08/19/2026 - 22:09:24: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 22:09:24: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 22:09:57: [admin.amxx] Login: "-{VIPER}-<8><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "104.28.162.138")
+L 08/19/2026 - 22:27:38: [GEOIP] Database info: GeoLite2 Country database 2.0
+L 08/19/2026 - 22:27:38: -------- Mapchange to de_dust2 --------
+L 08/19/2026 - 22:27:47: [admin.amxx] Login: "-{VIPER}-<1><STEAM_2:0:1056747157><>" became an admin (account "-{VIPER}-") (access "abcdefghijklmnopqrstuv") (address "104.28.162.138")
+L 08/19/2026 - 22:45:56: [mapchooser.amxx] Vote: Voting for the nextmap started
+L 08/19/2026 - 22:46:11: [mapchooser.amxx] Vote: Voting for the nextmap finished. The nextmap will be de_airstrip
+L 08/19/2026 - 22:48:04: -------- Mapchange to de_airstrip --------

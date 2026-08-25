@@ -1,0 +1,97 @@
+L 08/13/2026 - 19:21:38: Start of error session.
+L 08/13/2026 - 19:21:38: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260813.log")
+L 08/13/2026 - 19:21:38: [AMXX] Invalid Plugin (plugin "darknight_custom_menu.amxx")
+L 08/13/2026 - 19:24:27: Start of error session.
+L 08/13/2026 - 19:24:27: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260813.log")
+L 08/13/2026 - 19:24:27: [AMXX] Invalid Plugin (plugin "darknight_custom_menu.amxx")
+L 08/13/2026 - 19:27:17: Start of error session.
+L 08/13/2026 - 19:27:17: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260813.log")
+L 08/13/2026 - 19:27:17: [AMXX] Invalid Plugin (plugin "darknight_custom_menu.amxx")
+L 08/13/2026 - 19:28:26: Start of error session.
+L 08/13/2026 - 19:28:26: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260813.log")
+L 08/13/2026 - 19:28:26: [AMXX] Invalid Plugin (plugin "darknight_custom_menu.amxx")
+L 08/13/2026 - 19:31:39: Start of error session.
+L 08/13/2026 - 19:31:39: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260813.log")
+L 08/13/2026 - 19:31:39: [AMXX] Invalid Plugin (plugin "darknight_custom_menu.amxx")
+L 08/13/2026 - 19:41:47: Start of error session.
+L 08/13/2026 - 19:41:47: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260813.log")
+L 08/13/2026 - 19:41:47: [AMXX] Invalid Plugin (plugin "darknight_custom_menu.amxx")
+L 08/13/2026 - 20:01:59: Start of error session.
+L 08/13/2026 - 20:01:59: Info (map "de_airstrip") (file "addons/amxmodx/logs/error_20260813.log")
+L 08/13/2026 - 20:01:59: [AMXX] Invalid Plugin (plugin "darknight_custom_menu.amxx")
+L 08/13/2026 - 22:01:50: Start of error session.
+L 08/13/2026 - 22:01:50: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260813.log")
+L 08/13/2026 - 22:01:50: [AMXX] Invalid Plugin (plugin "darknight_custom_menu.amxx")
+L 08/13/2026 - 22:22:01: Start of error session.
+L 08/13/2026 - 22:22:01: Info (map "de_airstrip") (file "addons/amxmodx/logs/error_20260813.log")
+L 08/13/2026 - 22:22:01: [AMXX] Invalid Plugin (plugin "darknight_custom_menu.amxx")
+L 08/13/2026 - 22:50:04: Start of error session.
+L 08/13/2026 - 22:50:04: Info (map "de_dust2") (file "addons/amxmodx/logs/error_20260813.log")
+L 08/13/2026 - 22:50:04: [AMXX] Plugin file open error (plugin "info_rules.amxx")
+L 08/13/2026 - 22:50:04: Function "block_buy" was not found
+L 08/13/2026 - 22:50:04: [AMXX] Run time error 19 (plugin "huds_menu.amxx") - debug not enabled!
+L 08/13/2026 - 22:50:04: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/13/2026 - 22:50:26: [nVault] Invalid vault id: 0
+
+L 08/13/2026 - 22:50:26: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/13/2026 - 22:50:26: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/13/2026 - 22:52:50: [nVault] Invalid vault id: 0
+
+L 08/13/2026 - 22:52:50: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/13/2026 - 22:52:50: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/13/2026 - 22:52:52: [nVault] Invalid vault id: 0
+
+L 08/13/2026 - 22:52:52: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/13/2026 - 22:52:52: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/13/2026 - 22:53:37: [nVault] Invalid vault id: 0
+
+L 08/13/2026 - 22:53:37: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/13/2026 - 22:53:37: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/13/2026 - 22:53:37: [nVault] Invalid vault id: 0
+
+L 08/13/2026 - 22:53:37: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/13/2026 - 22:53:37: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/13/2026 - 22:54:12: [nVault] Invalid vault id: 0
+
+L 08/13/2026 - 22:54:12: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/13/2026 - 22:54:12: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/13/2026 - 23:10:15: [nVault] Invalid vault id: 0
+
+L 08/13/2026 - 23:10:15: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/13/2026 - 23:10:15: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/13/2026 - 23:10:15: [nVault] Invalid vault id: 0
+
+L 08/13/2026 - 23:10:15: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_close") - debug not enabled!
+L 08/13/2026 - 23:10:15: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/13/2026 - 23:10:15: Start of error session.
+L 08/13/2026 - 23:10:15: Info (map "de_airstrip") (file "addons/amxmodx/logs/error_20260813.log")
+L 08/13/2026 - 23:10:15: [AMXX] Plugin file open error (plugin "info_rules.amxx")
+L 08/13/2026 - 23:10:16: Function "block_buy" was not found
+L 08/13/2026 - 23:10:16: [AMXX] Run time error 19 (plugin "huds_menu.amxx") - debug not enabled!
+L 08/13/2026 - 23:10:16: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/13/2026 - 23:18:16: [nVault] Invalid vault id: 0
+
+L 08/13/2026 - 23:18:16: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_get") - debug not enabled!
+L 08/13/2026 - 23:18:16: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/13/2026 - 23:21:28: [nVault] Invalid vault id: 0
+
+L 08/13/2026 - 23:21:28: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/13/2026 - 23:21:28: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/13/2026 - 23:21:28: [nVault] Invalid vault id: 0
+
+L 08/13/2026 - 23:21:28: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_close") - debug not enabled!
+L 08/13/2026 - 23:21:28: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/13/2026 - 23:21:28: Start of error session.
+L 08/13/2026 - 23:21:28: Info (map "de_inferno") (file "addons/amxmodx/logs/error_20260813.log")
+L 08/13/2026 - 23:21:28: [AMXX] Plugin file open error (plugin "info_rules.amxx")
+L 08/13/2026 - 23:21:29: Function "block_buy" was not found
+L 08/13/2026 - 23:21:29: [AMXX] Run time error 19 (plugin "huds_menu.amxx") - debug not enabled!
+L 08/13/2026 - 23:21:29: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/13/2026 - 23:26:37: [nVault] Invalid vault id: 0
+
+L 08/13/2026 - 23:26:37: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_set") - debug not enabled!
+L 08/13/2026 - 23:26:37: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
+L 08/13/2026 - 23:36:51: [nVault] Invalid vault id: 0
+
+L 08/13/2026 - 23:36:51: [AMXX] Run time error 10 (plugin "huds_menu.amxx") (native "nvault_close") - debug not enabled!
+L 08/13/2026 - 23:36:51: [AMXX] To enable debug mode, add "debug" after the plugin name in plugins.ini (without quotes).
